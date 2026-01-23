@@ -132,8 +132,8 @@ a {
 }
 
 .list--tick {
-  list-style-image: url(../images/198021652_e4b76ac6-f72f-4dc9-ab1a-ece0d267d19e.svg);
-  padding-left: 3rem;
+  list-style-image: url(../images/tick.svg);
+  padding-left: 6rem;
 }
 
 .list--tick .list__item {
@@ -145,4 +145,24 @@ a {
   .list--tick .list__item {
     padding-left: 0;
   }
+}
+
+/* Icons */
+.icon {
+  width: 40px;
+  height: 40px;
+}
+
+.icon--primary {
+  fill: var(--color-primary);
+}
+
+.icon-container {
+  background: #f3f9fa;
+  width: 64px;
+  height: 64px;
+  border-radius: 100%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
 }
